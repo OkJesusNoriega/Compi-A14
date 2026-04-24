@@ -13,6 +13,7 @@ using System.Windows.Forms;
 using System;
 using System.Drawing;
 using System.Windows.Forms;
+using Compilador.UI.CORE;
 
 namespace Compilador.UI.Forms
 {
